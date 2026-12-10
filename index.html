@@ -1,13 +1,187 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIMO · Electricista profesional</title>
+  <meta name="description" content="PRIMO, electricista profesional. Instalaciones, reparaciones, boletines y urgencias 24h.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>la web del primo</h1>
-    <h2>Web del primo que tengo q hacer</h2>
+
+  <!-- CABECERA -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">
+        <span class="logo__bolt">⚡</span>PRIMO
+      </a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#por-que">Por qué PRIMO</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#contacto" class="btn btn--small">Pide presupuesto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="tag">Electricista autorizado · Urgencias 24h</p>
+        <h1>La luz vuelve<br>cuando llega <span class="highlight">PRIMO</span>.</h1>
+        <p class="hero__lead">
+          Instalaciones, reparaciones y averías eléctricas para hogares y negocios.
+          Trabajo limpio, precio cerrado y sin sorpresas.
+        </p>
+        <div class="hero__actions">
+          <a href="tel:+34600000000" class="btn">📞 Llamar ahora</a>
+          <a href="#contacto" class="btn btn--ghost">Presupuesto gratis</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>15+</strong><span>años de oficio</span></li>
+          <li><strong>2.000+</strong><span>trabajos hechos</span></li>
+          <li><strong>&lt;1h</strong><span>en urgencias</span></li>
+        </ul>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="bolt-card">
+          <div class="bolt-card__icon">⚡</div>
+          <p>Servicio de urgencias</p>
+          <strong>24 h · 365 días</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <p class="tag">Qué hago</p>
+      <h2>Servicios</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card__icon">🔌</div>
+          <h3>Instalaciones nuevas</h3>
+          <p>Instalación eléctrica completa en viviendas, locales y reformas, según normativa vigente.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🛠️</div>
+          <h3>Averías y reparaciones</h3>
+          <p>Cortes de luz, diferenciales que saltan, enchufes quemados. Diagnóstico rápido y solución al momento.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">📄</div>
+          <h3>Boletines y certificados</h3>
+          <p>Certificados de instalación eléctrica para altas de suministro y aumentos de potencia.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">💡</div>
+          <h3>Iluminación LED</h3>
+          <p>Cambio a LED, iluminación decorativa y exterior. Ahorra en la factura desde el primer mes.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🔋</div>
+          <h3>Cargadores de coche</h3>
+          <p>Instalación de puntos de recarga para vehículo eléctrico en garaje particular o comunitario.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🏠</div>
+          <h3>Cuadros eléctricos</h3>
+          <p>Renovación y adecuación de cuadros, protecciones y tomas de tierra para mayor seguridad.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ -->
+  <section class="section section--dark" id="por-que">
+    <div class="container why">
+      <div>
+        <p class="tag">Por qué PRIMO</p>
+        <h2>Un electricista de confianza, como de la familia.</h2>
+        <p class="muted">
+          Atiendo cada trabajo personalmente. Te explico qué pasa, cuánto cuesta y cuánto tardo,
+          antes de tocar un solo cable.
+        </p>
+      </div>
+      <ul class="checks">
+        <li><span>✓</span> Presupuesto gratis y sin compromiso</li>
+        <li><span>✓</span> Precio cerrado antes de empezar</li>
+        <li><span>✓</span> Electricista autorizado y con seguro</li>
+        <li><span>✓</span> Garantía en todos los trabajos</li>
+        <li><span>✓</span> Puntualidad y limpieza</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- OPINIONES (sustituir por reseñas reales de clientes) -->
+  <section class="section" id="opiniones">
+    <div class="container">
+      <p class="tag">Opiniones</p>
+      <h2>Lo que dicen los clientes</h2>
+      <div class="grid grid--3">
+        <blockquote class="quote">
+          <p>«Aquí irá la reseña de un cliente real.»</p>
+          <cite>— Nombre del cliente</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>«Aquí irá la reseña de un cliente real.»</p>
+          <cite>— Nombre del cliente</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>«Aquí irá la reseña de un cliente real.»</p>
+          <cite>— Nombre del cliente</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section section--accent" id="contacto">
+    <div class="container contact">
+      <div>
+        <h2>¿Tienes un problema eléctrico?</h2>
+        <p>Cuéntame qué necesitas y te respondo lo antes posible.</p>
+        <ul class="contact__info">
+          <li>📞 <a href="tel:+34600000000">600 000 000</a></li>
+          <li>💬 <a href="https://wa.me/34600000000">WhatsApp</a></li>
+          <li>✉️ <a href="mailto:info@primoelectricista.com">info@primoelectricista.com</a></li>
+          <li>🕒 Lun–Vie 8:00–20:00 · Urgencias 24h</li>
+        </ul>
+      </div>
+      <form class="form" action="#" method="post">
+        <label>Nombre
+          <input type="text" name="nombre" required>
+        </label>
+        <label>Teléfono
+          <input type="tel" name="telefono" required>
+        </label>
+        <label>¿Qué necesitas?
+          <textarea name="mensaje" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn btn--dark">Enviar solicitud</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- PIE -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#inicio" class="logo"><span class="logo__bolt">⚡</span>PRIMO</a>
+      <p>© 2026 PRIMO Electricista. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de llamada (móvil) -->
+  <a href="tel:+34600000000" class="call-float" aria-label="Llamar">📞</a>
+
 </body>
 </html>
